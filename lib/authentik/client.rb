@@ -172,7 +172,7 @@ module Authentik
 
             base = c.to_s.delete_suffix("Api").downcase
             [base.to_sym, klass]
-        end
+          end
           .to_h
       end
     end
